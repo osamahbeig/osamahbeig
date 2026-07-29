@@ -17,6 +17,7 @@ Selling was the hardest function to automate. It's the one I've automated.
 
 ## Start Here
 
+- 🔎 **[eval-health](https://github.com/osamahbeig/eval-health)** - a deterministic linter for LLM eval results. Nine ways your eval lies to you, each caught by a rule, not a vibe. Born from a 40-config model tournament where the scoreboard lied before the models did. One Python file, no dependencies.
 - 🎨 **[Hermes Skin Lab](https://github.com/osamahbeig/hermes-skin-lab)** - design a terminal agent's whole personality in your browser. 30 skins, palette synth, ASCII art tools. [Try it live](https://hermes-skin-lab-dev.pages.dev)
 
 ## Now
