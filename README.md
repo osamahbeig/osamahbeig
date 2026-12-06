@@ -1,10 +1,10 @@
 # Osamah Beig
 
-**Dubai** · **Founder & Senior Creative Strategist at Uponly**
+**Dubai** · **Full-Stack Marketer** · **Founder & Senior Creative Strategist at Uponly**
 
-Started in design at Memac Ogilvy and became Creative Director working on brands such as Coca-Cola, Red Bull, Nissan, and Aramco. Moved into US direct response in 2017: VSLs, advertorials, static and video ads, landing pages, paid growth, and distribution across DTC, subscription apps, and high-ticket funnels.
+Started in design at Memac Ogilvy and became Creative Director working on brands such as Coca-Cola, Red Bull, Nissan, and Aramco. Moved into US direct response in 2017, working full-stack across the funnel: creative strategy, VSLs, advertorials, landing pages, checkout and upsell conversion, paid growth, and distribution for DTC, subscription apps, and high-ticket offers.
 
-I build internal tools and marketing utilities here around ad research, creative production, and funnel diagnostics.
+I build internal tools and marketing utilities here around ad research, creative production, and full-funnel diagnostics.
 
 ## Links
 
